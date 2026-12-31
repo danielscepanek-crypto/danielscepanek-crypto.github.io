@@ -2,4 +2,4 @@
 
 Website of the game Memoblok.
 
-[Privacy policy](https://danielscepanek-crypto.github.io/privacy.html)
+[Privacy policy](https://gentle-cake-7ae1.daniel-scepanek.workers.dev/privacy)
